@@ -6,7 +6,7 @@ ronda lets Claude change an existing web app from a GitHub repository. It runs a
 
 1. Add the ronda plugin in Claude.
 2. Open the plugin's Connectors tab, connect the ronda connector and sign in to your ronda account. If you do not have one yet, you can create it during sign-in. You will also be asked to connect GitHub.
-3. Ask Claude to change something in one of your repositories, for example "Shorten the headline on my homepage" or "Fix the mobile menu so it does not cover the logo".
+3. Ask Claude to change something in one of your repositories, for example "Shorten the headline on my home page" or "Fix the mobile menu so it does not cover the logo".
 4. Open the preview link Claude shares, review the changes on the card, and ask for a pull request when you are happy.
 
 The first time you start a project, the sandbox takes a minute or two to boot.
