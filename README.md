@@ -1,12 +1,12 @@
 # ronda for Claude
 
-ronda lets Claude change an existing web app from a GitHub repository. It runs an isolated copy of your site in a sandbox, shows you a live preview, lets you review each change, and opens a pull request when you say so. Nothing reaches your repository until you ask for a pull request, and ronda never merges or deploys anything.
+ronda lets Claude keep building your own web app from its GitHub repository: ask for the next feature or a bug fix, see it running in a live preview, then get a pull request. It runs an isolated copy of your app in a sandbox, lets you review each change, and opens a pull request when you say so. Nothing reaches your repository until you ask for a pull request, and ronda never merges or deploys anything. No app yet? Ask for a new starter site and build on it from there.
 
 ## How to use it
 
 1. Add the ronda plugin in Claude.
 2. Open the plugin's Connectors tab, connect the ronda connector and sign in to your ronda account. If you do not have one yet, you can create it while you sign in. You will also be asked to connect GitHub.
-3. Ask Claude to change something in one of your repositories, for example "Shorten the headline on my home page" or "Fix the mobile menu so it does not cover the logo".
+3. Ask Claude for a feature or a fix in one of your repositories, for example "Add a contact page with a form to my app" or "Fix the mobile menu so it does not cover the logo".
 4. Open the preview Claude shares, review the changes on the card, and ask for a pull request when you are happy.
 
 The first time you start a project, the sandbox takes a minute or two to boot.
